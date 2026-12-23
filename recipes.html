@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ChefBook — простые и вкусные рецепты на каждый день" />
+    <title>Рецепты — ChefBook</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <video class="bg-video" src="video/cooking.mp4" autoplay muted loop playsinline></video>
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">✳</span>
+          ChefBook
+        </a>
+        <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+        <nav class="navlinks">
+          <a href="index.html">Главная</a>
+          <a class="active" href="recipes.html">Рецепты</a>
+          <a href="dish.html">О блюдах</a>
+        </nav>
+        <a class="nav-cta" href="recipes.html">Найти рецепт ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Коллекция ChefBook</span>
+          <h1>Каталог рецептов</h1>
+          <p>
+            Собрали идеи на любой случай: от лёгких салатов до любимых домашних десертов.
+            Найдите свой следующий вкусный эксперимент.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 10px">
+        <div class="container">
+          <button class="btn find-food" style="margin-bottom: 20px">
+            Подобрать по продуктам →
+          </button>
+          <div class="filters">
+            <div class="searchbox">
+              <input
+                id="recipeSearch"
+                type="search"
+                placeholder="Поиск по названию или ингредиенту..."
+                aria-label="Поиск рецептов"
+              />
+            </div>
+            <button class="filter-btn active" data-filter="Все">Все</button>
+            <button class="filter-btn" data-filter="Паста">Паста</button>
+            <button class="filter-btn" data-filter="Выпечка">Выпечка</button>
+            <button class="filter-btn" data-filter="Супы">Супы</button>
+            <button class="filter-btn" data-filter="Салаты">Салаты</button>
+            <button class="filter-btn" data-filter="Десерты">Десерты</button>
+            <button class="filter-btn" data-filter="Завтраки">Завтраки</button>
+          </div>
+          <div class="recipe-grid" id="recipeGrid"></div>
+          <div class="empty" id="emptyState">
+            По вашему запросу ничего не найдено. Попробуйте изменить поиск.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <div>
+          <div class="footer-brand">ChefBook ✳</div>
+          <p>Готовьте с удовольствием. Каждый день.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Главная</a>
+          <a href="recipes.html">Рецепты</a>
+          <a href="dish.html">О блюдах</a>
+        </div>
+        <p>
+          ©
+          <span data-year></span>
+          ChefBook
+        </p>
+      </div>
+    </footer>
+
+    <script src="Js/script.js"></script>
+  </body>
+</html>

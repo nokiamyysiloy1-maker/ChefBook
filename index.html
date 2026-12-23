@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ChefBook — простые и вкусные рецепты на каждый день" />
+    <title>Главная — ChefBook</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <video class="bg-video" src="video/cooking.mp4" autoplay muted loop playsinline></video>
+
+    <header>
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">✳</span>
+          ChefBook
+        </a>
+        <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+        <nav class="navlinks">
+          <a class="active" href="index.html">Главная</a>
+          <a href="recipes.html">Рецепты</a>
+          <a href="dish.html">О блюдах</a>
+        </nav>
+        <a class="nav-cta" href="recipes.html">Найти рецепт ↗</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="reveal">
+            <span class="eyebrow">Вдохновение на вашей кухне</span>
+            <h1>
+              Вкусные моменты
+              <br />
+              начинаются
+              <em>дома.</em>
+            </h1>
+            <p class="hero-copy">
+              Выберите продукты из холодильника. ChefBook подскажет, что приготовить и что
+              докупить.
+            </p>
+            <div class="hero-actions">
+              <button class="btn find-food">Что есть дома? →</button>
+              <a class="btn btn-light" href="recipes.html">Все рецепты</a>
+            </div>
+          </div>
+          <div class="hero-photo fade-in">
+            <img src="images/salad.jpg" alt="Салат с авокадо, огурцами и помидорами черри" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="popular">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Выбор редакции</span>
+              <h2>Популярные рецепты</h2>
+            </div>
+            <p>
+              От быстрого завтрака до уютного ужина — выберите то, что поднимет настроение
+              сегодня.
+            </p>
+          </div>
+          <div class="recipe-grid">
+            <article class="recipe-card">
+              <div class="card-image">
+                <img src="images/pasta.jpg" alt="Паста с томатами" />
+                <span class="tag">Паста</span>
+              </div>
+              <div class="card-body">
+                <h3>Паста с томатами</h3>
+                <p>Ароматный соус, свежий базилик и любимая паста.</p>
+                <div class="meta">
+                  <span>◷ 25 мин.</span>
+                  <span>♧ Легко</span>
+                </div>
+                <div class="card-bottom">
+                  <strong>На каждый день</strong>
+                  <a class="text-link" href="dish.html?id=1">Рецепт →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="recipe-card">
+              <div class="card-image">
+                <img src="images/pizza.jpg" alt="Пицца" />
+                <span class="tag">Выпечка</span>
+              </div>
+              <div class="card-body">
+                <h3>Пицца «Маргарита»</h3>
+                <p>Тонкое тесто, томаты и тянущаяся моцарелла.</p>
+                <div class="meta">
+                  <span>◷ 40 мин.</span>
+                  <span>♧ Средне</span>
+                </div>
+                <div class="card-bottom">
+                  <strong>Любимая классика</strong>
+                  <a class="text-link" href="dish.html?id=2">Рецепт →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="recipe-card">
+              <div class="card-image">
+                <img src="images/soup.jpg" alt="Тыквенный суп" />
+                <span class="tag">Супы</span>
+              </div>
+              <div class="card-body">
+                <h3>Крем-суп из тыквы</h3>
+                <p>Нежный, согревающий и невероятно ароматный.</p>
+                <div class="meta">
+                  <span>◷ 35 мин.</span>
+                  <span>♧ Легко</span>
+                </div>
+                <div class="card-bottom">
+                  <strong>Уют в тарелке</strong>
+                  <a class="text-link" href="dish.html?id=3">Рецепт →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="promo">
+            <div>
+              <span class="eyebrow" style="color: #e8c6a6">Готовить просто</span>
+              <h2>Найдите блюдо под своё настроение</h2>
+              <p>
+                Выбирайте ингредиенты, ищите рецепты и создавайте свои кулинарные истории.
+              </p>
+            </div>
+            <a class="btn" href="recipes.html">Перейти в каталог ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <div>
+          <div class="footer-brand">ChefBook ✳</div>
+          <p>Готовьте с удовольствием. Каждый день.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Главная</a>
+          <a href="recipes.html">Рецепты</a>
+          <a href="dish.html">О блюдах</a>
+        </div>
+        <p>
+          ©
+          <span data-year></span>
+          ChefBook
+        </p>
+      </div>
+    </footer>
+
+    <script src="Js/script.js"></script>
+  </body>
+</html>
